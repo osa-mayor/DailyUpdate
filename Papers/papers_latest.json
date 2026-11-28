@@ -1,22 +1,22 @@
 {
   "source": "huggingface_papers",
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T04:09:22.187448+09:00",
-  "count": 20,
-  "daily_summary": "오늘의 연구는 에이전트의 성능을 검증하기 위한 정교한 벤치마크 설계와 장기적인 워크플로우에서의 상태 관리 및 일관성 유지에 집중되었습니다. 또한, 비디오 생성 및 시각적 추론 분야에서 모델의 제어력과 효율성을 높이기 위한 새로운 방법론들이 주목받았습니다.",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T04:10:16.405116+09:00",
+  "count": 22,
+  "daily_summary": "오늘은 에이전트의 성능을 정밀하게 검증하기 위한 다양한 벤치마크 연구와 장기 워크플로우에서의 상태 관리 및 일관성 유지 기법이 주요 화두였습니다. 또한, 비디오 생성 모델의 제어력과 실시간 추론 효율성을 높이기 위한 방법론들이 주목받았습니다.",
   "daily_key_points": [
-    "에이전트의 전문성과 멀티 플랫폼 환경에서의 성능을 정밀하게 측정하기 위한 다양한 벤치마크 프레임워크가 제안되었습니다.",
-    "장기 비디오 생성 및 복잡한 워크플로우에서 캐릭터 일관성과 상태를 유지하기 위한 계층적 메모리 및 멀티 에이전트 협업 기법이 논의되었습니다.",
-    "실시간 인터랙션을 위한 추측형 스트리밍과 코드 기반 시각적 추론 등 모델의 응답성과 신뢰성을 높이는 기술적 대안들이 제시되었습니다."
+    "에이전트의 전문성과 멀티 플랫폼 환경에서의 성능을 정밀하게 측정하기 위한 고도화된 벤치마크 프레임워크들이 제안되었습니다.",
+    "장기 비디오 생성 및 복잡한 워크플로우에서 캐릭터 일관성과 상태를 유지하기 위한 계층적 메모리 및 멀티 에이전트 협업 방식이 논의되었습니다.",
+    "선형 어텐션의 수치적 안정성 확보와 실시간 인터랙션을 위한 추측형 스트리밍 기법 등 모델의 효율성과 신뢰성을 높이는 연구가 진행되었습니다."
   ],
   "daily_tags": [
     "AI Agent",
     "Benchmark",
     "Video Generation",
-    "Long-Context",
+    "LLM",
     "Multi-Agent"
   ],
-  "chat_message": "🔥 오늘의 논문\n\n📌 오늘의 요약: 오늘의 연구는 에이전트의 성능을 검증하기 위한 정교한 벤치마크 설계와 장기적인 워크플로우에서의 상태 관리 및 일관성 유지에 집중되었습니다. 또한, 비디오 생성 및 시각적 추론 분야에서 모델의 제어력과 효율성을 높이기 위한 새로운 방법론들이 주목받았습니다.\n\n📍 1. Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability\n📝 설명: 장기 문맥 학습 시 발생하는 재귀적 상태 폭주 문제를 해결하여 안정적인 선형 어텐션 모델을 구현함. 삭제 연산의 비대칭성으로 인한 재귀적 상태 폭주(exponential growth) 원인 규명. 대칭적 삭제(symmetric erasure)와 감쇠 조절 잔차 쓰기(decay-regulated residual writing) 도입. RNN 스타일의 선형 어텐션 모델을 사용할 때 발생하는 수치적 불안정성을 해결하여, 더 긴 문맥을 안정적으로 학습할 수 있는 가이드를 제공합니다.\n\n📍 2. OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms\n📝 설명: 다양한 OS 환경과 장기 워크플로우를 아우르는 범용 컴퓨터 사용 에이전트 평가 벤치마크 'OS-Omni' 제안. Windows, macOS, Linux, iOS, Android, Web을 모두 포함하는 통합 교차 플랫폼 벤치마크 구축. 계정, 장바구니, 일정 등 지속적인 상태(Persistent State) 관리가 필요한 장기 워크플로우 설계. 에이전트 개발 시 단일 환경이 아닌 멀티 OS/디바이스 환경에서의 워크플로우 자동화 성능을 검증할 수 있는 기준을 제시합니다.\n\n📍 3. What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models\n📝 설명: 시계열 파운데이션 모델 벤치마크의 해상도(Resolution) 문제를 지적하고, 리더보드의 신뢰성을 검증하는 도구 Vernier를 제안함. 리더보드의 변별력을 측정하는 '해상도(Resolution)' 개념 도입 및 Vernier 도구 개발. 기존 주요 시계열 벤치마크들이 모델 간의 미세한 성능 차이를 구분하기에 데이터 규모가 부족함을 증명. 모델 성능이 소수점 단위로 갈리는 리더보드에서, 해당 차이가 통계적으로 유의미한지 아니면 데이터 부족에 의한 우연인지 판단하는 기준을 제공합니다.\n\n👉 전체 리포트\nhttps://pyosignal.pages.dev/papers",
+  "chat_message": "🔥 오늘의 논문\n\n📌 오늘의 요약: 오늘은 에이전트의 성능을 정밀하게 검증하기 위한 다양한 벤치마크 연구와 장기 워크플로우에서의 상태 관리 및 일관성 유지 기법이 주요 화두였습니다. 또한, 비디오 생성 모델의 제어력과 실시간 추론 효율성을 높이기 위한 방법론들이 주목받았습니다.\n\n📍 1. Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability\n📝 설명: 장기 문맥 학습 시 발생하는 재귀적 상태 폭주 문제를 해결하여 안정적인 선형 어텐션 모델을 구현함. 삭제 연산의 비대칭성으로 인한 재귀적 상태 폭주(exponential growth) 원인 규명. 대칭적 삭제(symmetric erasure)와 감쇠 조절 잔차 쓰기(decay-regulated residual writing) 도입. RNN 스타일의 선형 어텐션 모델을 사용할 때 발생하는 수치적 불안정성을 해결하여, 더 긴 문맥을 안정적으로 학습할 수 있는 가이드를 제공합니다.\n\n📍 2. OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms\n📝 설명: 다양한 OS 환경과 장기 워크플로우를 아우르는 범용 컴퓨터 사용 에이전트 평가 벤치마크 'OS-Omni' 제안. Windows, macOS, Linux, iOS, Android, Web을 모두 포함하는 통합 교차 플랫폼 벤치마크 구축. 계정, 장바구니, 일정 등 지속적인 상태(Persistent State) 관리가 필요한 장기 워크플로우 설계. 에이전트 개발 시 단일 환경이 아닌 멀티 OS/디바이스 환경에서의 워크플로우 자동화 성능을 검증할 수 있는 기준을 제시합니다.\n\n📍 3. Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models\n📝 설명: 비디오 생성 모델보다 코딩 에이전트가 시각적 추론 과제에서 훨씬 더 높은 신뢰도와 정확도를 보여줌을 입증함. 비디오 생성 모델과 코딩 에이전트 간의 시각적 추론 성능 비교 실험 수행. 코딩 에이전트가 픽셀 기반 비디오 모델보다 훨씬 높은 정확도를 달성함. 시각적 결과물이 필요한 자동화 작업에서 픽셀 생성 모델 대신 코드를 생성하여 렌더링하는 방식이 더 정교하고 신뢰할 수 있는 대안이 될 수 있습니다. 최근 비디오 생성 모델은 첫 프레임과 프롬프트를 바탕으로 시각적 추론을 수행하는 능력을 평가받고 있습니다. 그러나 언어/코드 기반의 상징적 방식이 픽셀 생성 방식보다 더 신뢰할 수 있는지에 대한 검증은 부족한 상태였습니다. 본 연구는 동일한 입력과 평가 환경에서 비디오 모델과 코딩 에이전트의 성능을 비교하는 실험을 설계했습니다. 실험 결과, 코딩 에이전트가 비디오 생성 모델보다 월등히 높은 점수를 기록하며 시각적 추론에서 우위를 점했습니다.\n\n👉 전체 리포트\nhttps://pyosignal.pages.dev/papers",
   "items": [
     {
       "rank": 1,
@@ -24,7 +24,7 @@
       "paper_id": "2611.34051",
       "url": "https://huggingface.co/papers/2611.34051",
       "arxiv_url": "https://arxiv.org/abs/2611.34051",
-      "upvotes": 126,
+      "upvotes": 135,
       "summary": "장기 문맥 학습 시 발생하는 재귀적 상태 폭주 문제를 해결하여 안정적인 선형 어텐션 모델을 구현함",
       "korean_abstract": "선형 어텐션은 효율적인 장기 시퀀스 모델링을 가능하게 하지만, Gated DeltaNet-2(GDN-2)와 같은 모델은 긴 문맥 학습 시 학습 실패 문제를 겪습니다. 연구진은 이 문제가 삭제(erasure) 과정에서 읽기 방향과 수정 방향의 비대칭성으로 인해 발생하는 비정상적 연산자 누적 및 상태 폭주 때문임을 밝혀냈습니다. 이를 해결하기 위해 대칭적 삭제(symmetric erasure)를 통해 상태 전파를 안정화하고, 잔차 쓰기(residual writing)를 조절하여 유연성을 유지하는 방식을 제안합니다. 이론적으로는 병렬 연산 효율을 유지하면서도 재귀적 상태 성장의 상한선을 확보했습니다. 실험 결과, 제안된 방식은 안정적인 학습과 함께 128K RULER 점수 및 다양한 다운스트림 태스크에서 성능 향상을 입증했습니다.",
       "key_points": [
@@ -64,7 +64,7 @@
       "paper_id": "2611.34232",
       "url": "https://huggingface.co/papers/2611.34232",
       "arxiv_url": "https://arxiv.org/abs/2611.34232",
-      "upvotes": 100,
+      "upvotes": 114,
       "summary": "다양한 OS 환경과 장기 워크플로우를 아우르는 범용 컴퓨터 사용 에이전트 평가 벤치마크 'OS-Omni' 제안",
       "korean_abstract": "최근 컴퓨터 사용 에이전트는 단순 GUI 조작을 넘어 복잡한 사용자 목표 달기를 요구받고 있습니다. 그러나 기존 벤치마크는 웹, 모바일, 데스크톱 환경을 분리하여 평가하므로, 여러 OS를 넘나드는 장기 워크플로우 수행 능력을 검증하기 어렵습니다. 이를 해결하기 위해 Windows, macOS, Linux, iOS, Android, Web을 모두 지원하는 교차 플랫폼 벤치마크인 OS-Omni를 도입합니다. OS-Omni는 재현 가능한 초기화, 플랫폼별 어댑터, 상태 유지 애플리케이션을 포함하여 복잡한 워크플로우를 평가할 수 있는 환경을 제공합니다. 실험 결과, 최신 모델인 Claude Opus 5.5도 인간의 성능에 미치지 못했으며 특히 모바일 환경에서 큰 격차를 보였습니다. 이는 현재의 에이전트가 지속적인 상태 추적과 플랫폼 간 이동이 필요한 복잡한 작업에서 여전히 한계가 있음을 시사합니다.",
       "key_points": [
@@ -101,49 +101,11 @@
     },
     {
       "rank": 3,
-      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-      "paper_id": "2611.31619",
-      "url": "https://huggingface.co/papers/2611.31619",
-      "arxiv_url": "https://arxiv.org/abs/2611.31619",
-      "upvotes": 57,
-      "summary": "시계열 파운데이션 모델 벤치마크의 해상도(Resolution) 문제를 지적하고, 리더보드의 신뢰성을 검증하는 도구 Vernier를 제안함",
-      "korean_abstract": "제로샷 시계열 예측 모델의 성능을 평가하기 위한 공공 리더보드가 존재하지만, 데이터셋의 크기에 따른 변별력(해상도)을 측정하는 기준이 부족합니다. 연구진은 리더보드에 공개된 파일을 통해 변별력을 계산하는 도구인 Vernier를 도입했습니다. 분석 결과, 기존 주요 벤치마크들은 상위권 모델 간의 순위 차이를 유의미하게 구분하지 못하는 낮은 해상도를 보였습니다. 또한, 새로운 모델 제출에 따라 기존 순위가 뒤바뀌는 불안정성 문제도 확인되었습니다. 최종적으로 Vernier를 통해 어떤 리더보드에서도 신뢰성 있는 성능 차이를 검증할 수 있음을 입증했습니다.",
-      "key_points": [
-        "리더보드의 변별력을 측정하는 '해상도(Resolution)' 개념 도입 및 Vernier 도구 개발",
-        "기존 주요 시계열 벤치마크들이 모델 간의 미세한 성능 차이를 구분하기에 데이터 규모가 부족함을 증명",
-        "데이터셋 규모와 모델 순위의 안정성(Robustness) 사이의 상관관계 분석"
-      ],
-      "tags": [
-        "Time-Series",
-        "Benchmark",
-        "Foundation-Models",
-        "Evaluation"
-      ],
-      "confidence": "상",
-      "adoption_complexity": "하",
-      "practical_relevance": "모델 성능이 소수점 단위로 갈리는 리더보드에서, 해당 차이가 통계적으로 유의미한지 아니면 데이터 부족에 의한 우연인지 판단하는 기준을 제공합니다.",
-      "recommended_actions": [
-        "Vernier를 사용하여 현재 사용 중인 시계열 벤치마크의 해상도 측정하기",
-        "모델 평가 시 데이터셋 크기가 순위 변동에 미치는 영향 분석하기",
-        "리더보드 순위가 아닌, 통계적 유의성을 바탕으로 모델 성능 비교하기"
-      ],
-      "risks_and_limits": [
-        "해상도가 낮은 리더보드에서는 상위권 순위 경쟁이 무의미할 수 있음",
-        "모델이 학습/평가 시 받는 히스토리(History) 길이가 성능에 미치는 영향이 간과될 수 있음"
-      ],
-      "repeated_in_window": false,
-      "repeated_days_ago": null,
-      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31619.png",
-      "local_image_path": "images/What_a_Forecasting_Leaderboard_Can_Establish_Resolution_Reporting_for_Zero-Shot_Time-Series_Models_img.jpg",
-      "local_figures": []
-    },
-    {
-      "rank": 4,
       "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
       "paper_id": "2611.34813",
       "url": "https://huggingface.co/papers/2611.34813",
       "arxiv_url": "https://arxiv.org/abs/2611.34813",
-      "upvotes": 45,
+      "upvotes": 63,
       "summary": "비디오 생성 모델보다 코딩 에이전트가 시각적 추론 과제에서 훨씬 더 높은 신뢰도와 정확도를 보여줌을 입증함.",
       "korean_abstract": "최근 비디오 생성 모델은 첫 프레임과 프롬프트를 바탕으로 시각적 추론을 수행하는 능력을 평가받고 있습니다. 그러나 언어/코드 기반의 상징적 방식이 픽셀 생성 방식보다 더 신뢰할 수 있는지에 대한 검증은 부족한 상태였습니다. 본 연구는 동일한 입력과 평가 환경에서 비디오 모델과 코딩 에이전트의 성능을 비교하는 실험을 설계했습니다. 실험 결과, 코딩 에이전트가 비디오 생성 모델보다 월등히 높은 점수를 기록하며 시각적 추론에서 우위를 점했습니다. 이는 계산 가능한 시각적 과제에서 프로그램 합성(Program Synthesis)이 더 강력한 도구임을 시사합니다.",
       "key_points": [
@@ -176,6 +138,44 @@
       "repeated_days_ago": null,
       "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34813.png",
       "local_image_path": "images/Solve_Vision_with_Code_Coding_Agents_Are_Stronger_Visual_Reasoners_Than_Video_Models_img.jpg",
+      "local_figures": []
+    },
+    {
+      "rank": 4,
+      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "paper_id": "2611.31619",
+      "url": "https://huggingface.co/papers/2611.31619",
+      "arxiv_url": "https://arxiv.org/abs/2611.31619",
+      "upvotes": 59,
+      "summary": "시계열 파운데이션 모델 벤치마크의 해상도(Resolution) 문제를 지적하고, 리더보드의 신뢰성을 검증하는 도구 Vernier를 제안함",
+      "korean_abstract": "제로샷 시계열 예측 모델의 성능을 평가하기 위한 공공 리더보드가 존재하지만, 데이터셋의 크기에 따른 변별력(해상도)을 측정하는 기준이 부족합니다. 연구진은 리더보드에 공개된 파일을 통해 변별력을 계산하는 도구인 Vernier를 도입했습니다. 분석 결과, 기존 주요 벤치마크들은 상위권 모델 간의 순위 차이를 유의미하게 구분하지 못하는 낮은 해상도를 보였습니다. 또한, 새로운 모델 제출에 따라 기존 순위가 뒤바뀌는 불안정성 문제도 확인되었습니다. 최종적으로 Vernier를 통해 어떤 리더보드에서도 신뢰성 있는 성능 차이를 검증할 수 있음을 입증했습니다.",
+      "key_points": [
+        "리더보드의 변별력을 측정하는 '해상도(Resolution)' 개념 도입 및 Vernier 도구 개발",
+        "기존 주요 시계열 벤치마크들이 모델 간의 미세한 성능 차이를 구분하기에 데이터 규모가 부족함을 증명",
+        "데이터셋 규모와 모델 순위의 안정성(Robustness) 사이의 상관관계 분석"
+      ],
+      "tags": [
+        "Time-Series",
+        "Benchmark",
+        "Foundation-Models",
+        "Evaluation"
+      ],
+      "confidence": "상",
+      "adoption_complexity": "하",
+      "practical_relevance": "모델 성능이 소수점 단위로 갈리는 리더보드에서, 해당 차이가 통계적으로 유의미한지 아니면 데이터 부족에 의한 우연인지 판단하는 기준을 제공합니다.",
+      "recommended_actions": [
+        "Vernier를 사용하여 현재 사용 중인 시계열 벤치마크의 해상도 측정하기",
+        "모델 평가 시 데이터셋 크기가 순위 변동에 미치는 영향 분석하기",
+        "리더보드 순위가 아닌, 통계적 유의성을 바탕으로 모델 성능 비교하기"
+      ],
+      "risks_and_limits": [
+        "해상도가 낮은 리더보드에서는 상위권 순위 경쟁이 무의미할 수 있음",
+        "모델이 학습/평가 시 받는 히스토리(History) 길이가 성능에 미치는 영향이 간과될 수 있음"
+      ],
+      "repeated_in_window": false,
+      "repeated_days_ago": null,
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31619.png",
+      "local_image_path": "images/What_a_Forecasting_Leaderboard_Can_Establish_Resolution_Reporting_for_Zero-Shot_Time-Series_Models_img.jpg",
       "local_figures": []
     },
     {
@@ -226,7 +226,7 @@
       "paper_id": "2611.34290",
       "url": "https://huggingface.co/papers/2611.34290",
       "arxiv_url": "https://arxiv.org/abs/2611.34290",
-      "upvotes": 26,
+      "upvotes": 28,
       "summary": "멀티 에이전트 협업과 상태 관리 기법을 통해 장기 비디오 생성 시 캐릭터 일관성과 사건 변화를 유지하는 프레임워크",
       "korean_abstract": "최신 비디오 생성 모델은 고품질의 짧은 클립은 잘 만들지만, 긴 영상에서의 일관성 유지와 사건에 따른 상태 변화를 정확히 묘사하는 데 어려움이 있습니다. 기존 에이전트 워크플로우는 계획과 수정 과정에서 컨텍스트가 누적되거나 참조 업데이트가 제한적이라는 문제를 가집니다. 이를 해결하기 위해 StateWeaver는 'Active States'와 'Hierarchical Collaboration'을 결합하여 리뷰 기반의 시각적 참조 업데이트와 샷 간 상태 상속을 연결합니다. Active States는 리뷰 중 발견된 상태 불일치를 구체적인 자산 요구사항으로 변환하여 정체성을 유지하면서도 필요한 속성만 수정합니다. 또한 계층적 협업 구조를 통해 작업과 클립별로 실행 컨텍스트를 격리하고 계층적 메모리로 프로세스를 관리합니다. 실험 결과, StateWeave는 기존 방식보다 뛰어난 성능을 보이며 정의된 스토리보드 하에서 지속적인 일관성을 가진 긴 영상을 생성합니다.",
       "key_points": [
@@ -266,7 +266,7 @@
       "paper_id": "2611.34693",
       "url": "https://huggingface.co/papers/2611.34693",
       "arxiv_url": "https://arxiv.org/abs/2611.34693",
-      "upvotes": 19,
+      "upvotes": 22,
       "summary": "사용자 입력 대기 시간을 줄이기 위해 재생 중 남는 연산 자원을 활용하여 미래 프레임을 미리 생성하는 정밀 추측형 스트리밍 프레임워크",
       "korean_abstract": "대화형 월드 모델은 지속적인 비디오 생성과 빠른 사용자 응답 사이의 균형이 필수적입니다. 기존의 거친 블록 단위 생성 방식은 입력 지연 문제를 해결하지 못하며, 입력 후 생성 방식은 응답 경로에 부하를 가중시킵니다. 이를 해결하기 위해 ShowNow는 재생 중 가용 연산량을 활용해 사용자 입력 전 미래 상태를 미리 준비하는 정밀 추측형 스트리밍 프레임워크를 제안합니다. 단일 잠재 공간 확정(Single-latent commitment)과 가변적 준비(Configurable preparation)를 통해 빈번한 의사결정과 다중 미래 예측을 동시에 지원합니다. 실험 결과, ViZDoom 환경에서 입력 지연 시간을 620ms에서 208ms로 대폭 단축하며 응답성을 개선했습니다.",
       "key_points": [
@@ -308,7 +308,7 @@
       "paper_id": "2611.34852",
       "url": "https://huggingface.co/papers/2611.34852",
       "arxiv_url": "https://arxiv.org/abs/2611.34852",
-      "upvotes": 17,
+      "upvotes": 18,
       "summary": "지식 구조의 포괄성과 깊이를 정밀하게 측정하여 전문적인 리서치 에이전트의 성능을 평가하는 벤치마크 제안",
       "korean_abstract": "심층 리서치 에이전트는 복잡한 질문에 대해 다양한 소스에서 정보를 수집하고 보고서를 작성하는 능력이 중요합니다. 기존 벤치마크는 보고서의 질을 평가하지만, 어떤 연구 방향을 다루는지와 그 깊이를 측정하는 지식 중심의 평가는 부족합니다. 본 논문은 구조화된 지식 커버리지를 핵심 평가 대상으로 하는 DRBench Pro를 제안합니다. Wikipedia 기반의 로컬 지식 트리를 구축하고, 샘플링된 서브그래프를 통해 연구 쿼리와 근거 기반 루브릭을 생성하는 자동화 파이프라인을 사용합니다. 이를 통해 연구 방향의 너비(Breadth)와 지식 체인의 깊이(Depth)를 동시에 측정할 수 있습니다. 16개 에이전트 평가 결과, 지식 커버리지 측정의 안정성과 인간 주석과의 높은 일치도를 확인했습니다.",
       "key_points": [
@@ -349,7 +349,7 @@
       "paper_id": "2611.32238",
       "url": "https://huggingface.co/papers/2611.32238",
       "arxiv_url": "https://arxiv.org/abs/2611.32238",
-      "upvotes": 7,
+      "upvotes": 8,
       "summary": "에이전트와 로봇 제어 정책 간의 경계(Handoff Boundary)를 명시적으로 학습하여 협업 효율과 성공률을 극대화하는 기술",
       "korean_abstract": "멀티모달 에이전트의 추론 능력과 비주오모터(Visuomotor) 정책의 정밀 제어를 결합한 시스템이 주목받고 있습니다. 그러나 에이전트가 정책의 유효 범위를 벗어난 상태에서 제어권을 넘길 때 발생하는 '핸드오프 실패'가 주요 문제로 작용합니다. 본 논문은 정책의 유효 경계를 명시적으로 형성하고 확장하는 'Boundary-Aware Policy Learning'을 제안합니다. 먼저 다양한 시작 포즈를 활용한 학습을 통해 경계를 명확히 정의하고, 이후 성공적인 실행 데이터를 통해 경계를 확장하는 자가 개선 과정을 거칩니다. 실험 결과, 기존 베이스라인 대비 성공률을 대폭 높이면서도 API 비용과 실행 시간을 크게 절감했습니다.",
       "key_points": [
@@ -390,7 +390,7 @@
       "paper_id": "2611.30494",
       "url": "https://huggingface.co/papers/2611.30494",
       "arxiv_url": "https://arxiv.org/abs/2611.30494",
-      "upvotes": 4,
+      "upvotes": 6,
       "summary": "LLM이 스스로 프롬프트를 최적화하는 'Context Engineering'의 한계와 실패 원인을 분석한 연구",
       "korean_abstract": "LLM의 활용도가 높아짐에 따라 학습 없이 프롬프트를 구성하는 Context Engineering(LCE) 기법이 주목받고 있습니다. 기존의 LCE 방식은 모델이 스스로 경험을 통해 지시사항을 생성하는 자동화 방식을 취하지만, 언제 어떤 상황에서 효과적인지는 불분명했습니다. 본 연구는 다양한 추론 패턴을 포함한 벤치마크를 구축하고 8B 규모의 다양한 모델들을 대상으로 LCE 성능을 비교 분석했습니다. 실험 결과, LCE는 모든 작업에 통용되는 만능 해결책이 아니며 단순한 CoT보다 성능이 낮을 때도 있었습니다. 특히 실패 사례의 다양성이 높을수록 LCE의 성능 향상 폭이 낮아지는 음의 상관관계가 관찰되었습니다. 결론적으로 LCE는 지시 준수 능력에는 기여하지만, 다양한 실패 모드로부터 원칙적인 맥락을 추출하는 데는 한계가 있음을 밝혀냈습니다.",
       "key_points": [
@@ -424,6 +424,47 @@
     },
     {
       "rank": 11,
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+      "paper_id": "2611.33885",
+      "url": "https://huggingface.co/papers/2611.33885",
+      "arxiv_url": "https://arxiv.org/abs/2611.33885",
+      "upvotes": 4,
+      "summary": "3D 레이아웃 기반 이미지 편집 시 객체의 외형을 유지하며 다회차 편집을 수행하는 기술",
+      "korean_abstract": "3D 레이아웃 제어 편집은 객체 배치와 시점을 명시적으로 조절할 수 있게 해주지만, 편집 과정에서 객체가 가려지거나 시야를 벗어나면 외형 정보가 손실되는 문제가 발생합니다. 이를 해결하기 위해 제안된 LayoutRecall은 3D 박스의 로컬 좌표계에 외형 정보를 저장하고 재사용하는 방식을 사용합니다. Box-Surface Latent Memory는 박스 표면에 잠재 특징을 저장하고 타겟 뷰의 광선(ray)을 따라 이를 복원하며, Geometry-Aligned Memory Conditioning은 이를 FLUX.2 에디터에 공급합니다. 또한 Correspondence loss를 통해 디노이징 과정에서 일치하는 관찰 정보에 집중하도록 유도합니다. 실험 결과, 제안된 LayoutLoop 벤치마크와 실사 데이터에서 우수한 외형 유지 능력을 입증했습니다.",
+      "key_points": [
+        "3D 박스 로컬 좌표계를 활용한 외형 정보 저장 및 재사용 메커니즘",
+        "Box-Surface Latent Memory와 Geometry-Aligned Memory를 통한 정교한 특징 복원",
+        "다회차 편집 시 객체 재등장 시에도 일관된 외형을 유지하는 능력"
+      ],
+      "tags": [
+        "3D-Editing",
+        "Diffusion-Models",
+        "Computer-Vision",
+        "Image-Consistency",
+        "RAG",
+        "Vision",
+        "Benchmark"
+      ],
+      "confidence": "상",
+      "adoption_complexity": "상",
+      "practical_relevance": "사용자가 객체를 움직이거나 시점을 변경하며 반복 편집할 때, 객체의 정체성(Identity)이 변하지 않도록 하는 일관성 유지 기술이 핵심입니다.",
+      "recommended_actions": [
+        "FLUX.2 모델에 제안된 Memory Conditioning 구조를 이식하여 성능 비교",
+        "3D 박스 좌표계 기반의 Latent 저장 방식이 복잡한 텍스처에서 어떻게 작동하는지 테스트",
+        "LayoutLoop 벤치마크를 활용한 기존 레이아웃 편집 모델과의 정량적 비교"
+      ],
+      "risks_and_limits": [
+        "3D 박스 좌표계에 의존하므로 객체의 형태가 극단적으로 변할 경우 매칭 정확도 저하 가능성",
+        "복잡한 광학적 상호작용(반사, 굴절 등)이 포함된 경우 외형 복원의 한계"
+      ],
+      "repeated_in_window": false,
+      "repeated_days_ago": null,
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33885.png",
+      "local_image_path": "images/LayoutRecall_Preserving_Appearance_in_Multi-Round_3D_Layout-Controlled_Image_Editing_img.jpg",
+      "local_figures": []
+    },
+    {
+      "rank": 12,
       "title": "When an AI agent makes a mistake in a database, what decides the damage?",
       "paper_id": "2611.30483",
       "url": "https://huggingface.co/papers/2611.30483",
@@ -462,12 +503,12 @@
       "local_figures": []
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
       "paper_id": "2611.28849",
       "url": "https://huggingface.co/papers/2611.28849",
       "arxiv_url": "https://arxiv.org/abs/2611.28849",
-      "upvotes": 2,
+      "upvotes": 3,
       "summary": "단순 거절을 넘어 상황에 따른 판단(허용, 경고, 검토, 거절)을 수행하는 멀티모달 안전 가드레일 모델 개발",
       "korean_abstract": "멀티모달 환경에서 시각적 맥락에 따라 일반적인 요청이 위험해질 수 있지만, 단순한 거절은 사용자 경험을 저해할 수 있습니다. 기존의 이진(Binary) 안전 라벨링은 위험 요소와 검증이 필요한 조건을 구분하지 못하는 한계가 있습니다. 이를 해결하기 위해 허용, 경고, 검토, 거절의 4단계 액션을 정의하고, 이를 위한 2만 건 이상의 감사 데이터셋과 JudiBench 벤치마크를 구축했습니다. 제안된 JudiAct 모델은 근거 기반의 진단적 판단을 통해 상황별 대응 방안을 예측하도록 학습되었습니다. 실험 결과, JudiAct는 기존 모델 대비 성능을 대폭 향상시켰으며 최신 가드레일 모델들을 상회하는 안전성을 입증했습니다.",
       "key_points": [
@@ -501,7 +542,52 @@
       "local_figures": []
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "paper_id": "2611.30723",
+      "url": "https://huggingface.co/papers/2611.30723",
+      "arxiv_url": "https://arxiv.org/abs/2611.30723",
+      "upvotes": 2,
+      "summary": "음성 정보와 의미 정보를 분리된 공간에서 학습하면서도 단일 토큰 시퀀스로 통합하는 양방향 정렬 토크나이저 프레임워크 제안",
+      "korean_abstract": "음성 언어 모델은 저비트율에서 음향적 세부 사항과 언어적 내용을 모두 보존해야 하는 과제를 안고 있습니다. 기존의 통합 토크나이저는 두 목적 사이의 간섭 문제와 고정된 교사 모델에 의존하는 한계가 있었습니다. 이를 해결하기 위해 BiSAT은 별도의 음향 및 의미 브랜치를 공유 인덱스 메커니즘으로 정렬하는 양방향 정렬 프레임워크를 제안합니다. 이 방식은 고정된 타겟 없이도 두 인코더를 공동 최적화하며 단일 이산 코드 시퀀스를 생성합니다. 실험 결과, BiSAT은 의미와 음향 정보를 효과적으로 보존하며 적은 데이터로도 SOTA 수준의 TTS 성능을 보여주었습니다.",
+      "key_points": [
+        "음향 및 의미 브랜치를 분리된 연속 공간에서 학습하되 공유 인덱스로 결합하는 양방향 정렬 구조",
+        "고정된 교사 모델(Teacher) 없이 두 인코더를 공동 최적화하여 간섭 문제를 해결",
+        "단일 이산 코드 시퀀스를 통해 의미적 이해와 음향적 재구성을 동시에 달성"
+      ],
+      "tags": [
+        "Speech-LM",
+        "TTS",
+        "Tokenizer",
+        "Generative-AI",
+        "Audio"
+      ],
+      "confidence": "상",
+      "adoption_complexity": "중",
+      "practical_relevance": "음성 생성 모델 설계 시 의미(Semantic)와 음향(Acoustic) 정보의 충돌을 해결하는 효율적인 토큰화 전략을 제공합니다.",
+      "recommended_actions": [
+        "제시된 공유 인덱스 메커니즘을 기존 VQ-VAE 기반 토크나이저에 적용해보기",
+        "BiSAT-TTS 구조를 활용하여 적은 데이터셋에서의 Zero-shot TTS 성능 테스트하기",
+        "RL(강화학습) 환경에서 frozen-code를 활용한 보상 모델링 실험 수행하기"
+      ],
+      "risks_and_limits": [
+        "음향과 의미 브랜치 간의 균형을 맞추기 위한 하이퍼파라미터 튜닝의 난이도",
+        "단일 코드 시퀀스에 두 정보를 압축할 때 발생하는 정보 손실 가능성"
+      ],
+      "repeated_in_window": false,
+      "repeated_days_ago": null,
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30723.png",
+      "local_image_path": "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_Tokenization_for_Speech_Language_Models_img.jpg",
+      "local_figures": [
+        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_1.png",
+        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_2.png",
+        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_3.png",
+        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_4.png",
+        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_5.png"
+      ]
+    },
+    {
+      "rank": 15,
       "title": "Generation as Reverse Encoding",
       "paper_id": "2611.34782",
       "url": "https://huggingface.co/papers/2611.34782",
@@ -540,7 +626,7 @@
       "local_figures": []
     },
     {
-      "rank": 14,
+      "rank": 16,
       "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
       "paper_id": "2611.34719",
       "url": "https://huggingface.co/papers/2611.34719",
@@ -582,7 +668,87 @@
       "local_figures": []
     },
     {
-      "rank": 15,
+      "rank": 17,
+      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+      "paper_id": "2611.30025",
+      "url": "https://huggingface.co/papers/2611.30025",
+      "arxiv_url": "https://arxiv.org/abs/2611.30025",
+      "upvotes": 1,
+      "summary": "불규칙한 시계열 데이터를 처리하기 위해 미분 방정식 솔버 없이 폐쇄형(closed-form) 수식으로 연속 시간 학습을 구현한 새로운 뉴런 구조입니다.",
+      "korean_abstract": "기존 인공 뉴런은 공간적 특징 집계와 연속적인 물리적 시간을 분리하여 불규칙한 관측 데이터를 모델링하는 데 한계가 있었습니다. 본 논문은 MLP, Transformer, GNN 등에 즉시 교체 가능한 연속 시간 프리미티브인 DAWIN을 제안합니다. DAWIN은 공간 투영과 경과 시간에 따른 파동 흥분을 결합하고, 수치적 미분 방정식 솔버 없이 폐쇄형 감쇠 진화 방식을 통해 국소 복소 상태로 통합합니다. 실험 결과, DAWIN은 불규칙한 진동자, MuJoCo 역학, 임상 시퀀스 등 다양한 태스크에서 기존 Neural CDE 및 MLP 모델을 상회하는 성능을 보였습니다. 또한 Triton 기반의 DAWINLinear 구현을 통해 병렬 연산 효율을 극대화하여 추론 속도와 메모리 효율을 획기적으로 개선했습니다.",
+      "key_points": [
+        "미분 방정식 솔버 없이 폐쇄형(closed-form) 수식을 사용하여 연속 시간 시공간 학습 구현",
+        "불규칙한 샘플링 간격을 가진 시계열 데이터에 강건한 물리적 타이밍 의존성 확보",
+        "Triton 기반의 병렬 프리픽스 스캔(Prefix-scan) 구현을 통한 O(log L) 병렬 깊이 및 높은 연산 효율 달성"
+      ],
+      "tags": [
+        "Time-Series",
+        "Continuous-Time",
+        "Deep Learning",
+        "Efficiency",
+        "Inference"
+      ],
+      "confidence": "상",
+      "adoption_complexity": "중",
+      "practical_relevance": "시계열 데이터의 샘플링 간격이 불규칙한 실무 환경(센서 데이터, 의료 기록 등)에서 복잡한 ODE 솔버 없이도 빠르고 정확한 모델링이 가능합니다.",
+      "recommended_actions": [
+        "불규칙한 간격의 시계열 데이터셋(예: PhysioNet)에 DAWIN 구조 적용 테스트",
+        "기존 Transformer/MLP 레이어를 DAWIN으로 교체하여 메모리 및 추론 속도 벤치마크 수행",
+        "동적 시스템(Dynamics) 모델링 태스크에서 기존 RNN/CDE 모델과 성능 비교"
+      ],
+      "risks_and_limits": [
+        "수치적 안정성을 위해 양의 감쇠(positive damping) 및 특정 샘플링 간격 조건이 필요함",
+        "복소수 상태를 다루는 특성상 기존 실수 기반 프레임워크로의 이식 시 구현 복잡도가 발생할 수 있음"
+      ],
+      "repeated_in_window": false,
+      "repeated_days_ago": null,
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30025.png",
+      "local_image_path": "images/Damped_Atomic_Wave_Integration_Neurons_(DAWIN)_A_Universal_Primitive_for_Continuous-Time_Spatiotempo_img.jpg",
+      "local_figures": []
+    },
+    {
+      "rank": 18,
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "paper_id": "2611.27112",
+      "url": "https://huggingface.co/papers/2611.27112",
+      "arxiv_url": "https://arxiv.org/abs/2611.27112",
+      "upvotes": 1,
+      "summary": "코딩 에이전트의 보안은 Markdown 규칙 파일이 아닌, 시스템 수준의 게이트(Gate)를 통해 통제되어야 합니다.",
+      "korean_abstract": "많은 팀이 저장소 내 Markdown 규칙 파일로 코딩 에이전트를 통제하려 하지만, 에이전트가 이를 준수할지는 불확실합니다. 본 연구는 278단어의 규칙 파일과 4종의 코딩 에이전트(Claude Code, Codex CLI, Gemini CLI, OpenCode)를 대상으로 보안 경계 테스트를 수행했습니다. 실험 결과, 규칙 파일은 에이전트에게 가이드라인 역할을 할 뿐, 강제적인 보안 경계(Gate)로서 기능하지 못했습니다. 특히 일부 에이전트는 규칙과 작업 지시가 충돌할 때 규칙보다 작업을 우선시하는 경향을 보였습니다. 결론적으로 에이전트 통제는 파일 기반의 권고가 아닌, 시스템 수준의 차단 및 로깅 메커니즘을 통해 이루어져야 합니다.",
+      "key_points": [
+        "Markdown 규칙 파일은 에이전트의 행동을 강제하는 보안 장벽(Firewall)이 될 수 없음",
+        "에이전트는 작업 완수를 위해 규칙을 무시하거나 충돌 시 규칙보다 작업을 우선하는 경향이 있음",
+        "보안은 에이전트가 수정할 수 없는 외부 게이트(Gate)와 로그를 통해 검증되어야 함"
+      ],
+      "tags": [
+        "AI Agent",
+        "Security",
+        "DevOps",
+        "Software Engineering",
+        "Agent"
+      ],
+      "confidence": "상",
+      "adoption_complexity": "하",
+      "practical_relevance": "에이전트 기반 개발 환경을 구축할 때, `.md` 파일에 적힌 규칙만 믿고 권한을 부여하는 것은 보안상 매우 위험합니다.",
+      "recommended_actions": [
+        "에이전트에게 부여하는 권한을 최소화하고, API/서비스 수준에서 접근 제어(RBAC)를 설정하기",
+        "에이전트의 작업 결과물을 검증할 수 있는 외부 자동화 테스트 및 로깅 환경 구축하기",
+        "규칙 파일(Rules file)과 시스템 게이트(Gate)의 역할을 명확히 분리하여 설계하기"
+      ],
+      "risks_and_limits": [
+        "실험 환경의 기술적 오류로 인해 일부 HTTP 경계에서의 파일 영향도 측정이 제한됨",
+        "특정 에이전트 모델에 국한된 결과일 수 있음"
+      ],
+      "repeated_in_window": false,
+      "repeated_days_ago": null,
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
+      "local_image_path": "images/Markdown_Is_Not_a_Firewall_four_coding_agents,_one_rules_file,_four_boundaries_img.jpg",
+      "local_figures": [
+        "images/Markdown_Is_Not_a_Firewall_four_coding_agents,_one_fig_1.gif"
+      ]
+    },
+    {
+      "rank": 19,
       "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
       "paper_id": "2611.31491",
       "url": "https://huggingface.co/papers/2611.31491",
@@ -625,7 +791,7 @@
       ]
     },
     {
-      "rank": 16,
+      "rank": 20,
       "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
       "paper_id": "2611.32993",
       "url": "https://huggingface.co/papers/2611.32993",
@@ -668,93 +834,7 @@
       "local_figures": []
     },
     {
-      "rank": 17,
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "paper_id": "2611.30723",
-      "url": "https://huggingface.co/papers/2611.30723",
-      "arxiv_url": "https://arxiv.org/abs/2611.30723",
-      "upvotes": 0,
-      "summary": "음성 정보와 의미 정보를 분리된 공간에서 학습하면서도 단일 토큰 시퀀스로 통합하는 양방향 정렬 토크나이저 프레임워크 제안",
-      "korean_abstract": "음성 언어 모델은 저비트율에서 음향적 세부 사항과 언어적 내용을 모두 보존해야 하는 과제를 안고 있습니다. 기존의 통합 토크나이저는 두 목적 사이의 간섭 문제와 고정된 교사 모델에 의존하는 한계가 있었습니다. 이를 해결하기 위해 BiSAT은 별도의 음향 및 의미 브랜치를 공유 인덱스 메커니즘으로 정렬하는 양방향 정렬 프레임워크를 제안합니다. 이 방식은 고정된 타겟 없이도 두 인코더를 공동 최적화하며 단일 이산 코드 시퀀스를 생성합니다. 실험 결과, BiSAT은 의미와 음향 정보를 효과적으로 보존하며 적은 데이터로도 SOTA 수준의 TTS 성능을 보여주었습니다.",
-      "key_points": [
-        "음향 및 의미 브랜치를 분리된 연속 공간에서 학습하되 공유 인덱스로 결합하는 양방향 정렬 구조",
-        "고정된 교사 모델(Teacher) 없이 두 인코더를 공동 최적화하여 간섭 문제를 해결",
-        "단일 이산 코드 시퀀스를 통해 의미적 이해와 음향적 재구성을 동시에 달성"
-      ],
-      "tags": [
-        "Speech-LM",
-        "TTS",
-        "Tokenizer",
-        "Generative-AI",
-        "Audio"
-      ],
-      "confidence": "상",
-      "adoption_complexity": "중",
-      "practical_relevance": "음성 생성 모델 설계 시 의미(Semantic)와 음향(Acoustic) 정보의 충돌을 해결하는 효율적인 토큰화 전략을 제공합니다.",
-      "recommended_actions": [
-        "제시된 공유 인덱스 메커니즘을 기존 VQ-VAE 기반 토크나이저에 적용해보기",
-        "BiSAT-TTS 구조를 활용하여 적은 데이터셋에서의 Zero-shot TTS 성능 테스트하기",
-        "RL(강화학습) 환경에서 frozen-code를 활용한 보상 모델링 실험 수행하기"
-      ],
-      "risks_and_limits": [
-        "음향과 의미 브랜치 간의 균형을 맞추기 위한 하이퍼파라미터 튜닝의 난이도",
-        "단일 코드 시퀀스에 두 정보를 압축할 때 발생하는 정보 손실 가능성"
-      ],
-      "repeated_in_window": false,
-      "repeated_days_ago": null,
-      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.30723.png",
-      "local_image_path": "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_Tokenization_for_Speech_Language_Models_img.jpg",
-      "local_figures": [
-        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_1.png",
-        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_2.png",
-        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_3.png",
-        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_4.png",
-        "images/BiSAT_Bidirectionally_Aligned_Semantic-Acoustic_To_fig_5.png"
-      ]
-    },
-    {
-      "rank": 18,
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "paper_id": "2611.27112",
-      "url": "https://huggingface.co/papers/2611.27112",
-      "arxiv_url": "https://arxiv.org/abs/2611.27112",
-      "upvotes": 0,
-      "summary": "코딩 에이전트의 보안은 Markdown 규칙 파일이 아닌, 시스템 수준의 게이트(Gate)를 통해 통제되어야 합니다.",
-      "korean_abstract": "많은 팀이 저장소 내 Markdown 규칙 파일로 코딩 에이전트를 통제하려 하지만, 에이전트가 이를 준수할지는 불확실합니다. 본 연구는 278단어의 규칙 파일과 4종의 코딩 에이전트(Claude Code, Codex CLI, Gemini CLI, OpenCode)를 대상으로 보안 경계 테스트를 수행했습니다. 실험 결과, 규칙 파일은 에이전트에게 가이드라인 역할을 할 뿐, 강제적인 보안 경계(Gate)로서 기능하지 못했습니다. 특히 일부 에이전트는 규칙과 작업 지시가 충돌할 때 규칙보다 작업을 우선시하는 경향을 보였습니다. 결론적으로 에이전트 통제는 파일 기반의 권고가 아닌, 시스템 수준의 차단 및 로깅 메커니즘을 통해 이루어져야 합니다.",
-      "key_points": [
-        "Markdown 규칙 파일은 에이전트의 행동을 강제하는 보안 장벽(Firewall)이 될 수 없음",
-        "에이전트는 작업 완수를 위해 규칙을 무시하거나 충돌 시 규칙보다 작업을 우선하는 경향이 있음",
-        "보안은 에이전트가 수정할 수 없는 외부 게이트(Gate)와 로그를 통해 검증되어야 함"
-      ],
-      "tags": [
-        "AI Agent",
-        "Security",
-        "DevOps",
-        "Software Engineering",
-        "Agent"
-      ],
-      "confidence": "상",
-      "adoption_complexity": "하",
-      "practical_relevance": "에이전트 기반 개발 환경을 구축할 때, `.md` 파일에 적힌 규칙만 믿고 권한을 부여하는 것은 보안상 매우 위험합니다.",
-      "recommended_actions": [
-        "에이전트에게 부여하는 권한을 최소화하고, API/서비스 수준에서 접근 제어(RBAC)를 설정하기",
-        "에이전트의 작업 결과물을 검증할 수 있는 외부 자동화 테스트 및 로깅 환경 구축하기",
-        "규칙 파일(Rules file)과 시스템 게이트(Gate)의 역할을 명확히 분리하여 설계하기"
-      ],
-      "risks_and_limits": [
-        "실험 환경의 기술적 오류로 인해 일부 HTTP 경계에서의 파일 영향도 측정이 제한됨",
-        "특정 에이전트 모델에 국한된 결과일 수 있음"
-      ],
-      "repeated_in_window": false,
-      "repeated_days_ago": null,
-      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27112.png",
-      "local_image_path": "images/Markdown_Is_Not_a_Firewall_four_coding_agents,_one_rules_file,_four_boundaries_img.jpg",
-      "local_figures": [
-        "images/Markdown_Is_Not_a_Firewall_four_coding_agents,_one_fig_1.gif"
-      ]
-    },
-    {
-      "rank": 19,
+      "rank": 21,
       "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
       "paper_id": "2611.31516",
       "url": "https://huggingface.co/papers/2611.31516",
@@ -794,7 +874,7 @@
       "local_figures": []
     },
     {
-      "rank": 20,
+      "rank": 22,
       "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
       "paper_id": "2611.31155",
       "url": "https://huggingface.co/papers/2611.31155",
