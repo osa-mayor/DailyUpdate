@@ -1,21 +1,50 @@
 {
   "source": "model_eval_signals",
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T04:33:09.023575+09:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T04:40:50.368069+09:00",
   "count": 6,
-  "daily_summary": "Hugging Face에서는 멀티모달(Image-to-Text, Image-to-Video) 기능 중심의 신규 모델들이 주목받았으며, LiveCodeBench에서는 O4-Mini 및 Gemini 시리즈 모델들이 상위권 성적을 기록하며 코딩 성능 경쟁을 보여주었습니다.",
+  "daily_summary": "Hugging Face에서는 경량화 및 특정 기능(OCR, Uncensored)에 특화된 모델들이 주목받았으며, LiveCodeBench에서는 Gemini 및 O4-Mini 모델들이 상위권 성적을 기록하며 코딩 성능 경쟁을 보여주었습니다.",
   "daily_key_points": [
-    "Inkling-2-Mini 시리즈 및 LTX-2.5 등 이미지/비디오 처리 파이프라인 지원 모델의 높은 관심",
-    "LiveCodeBench 벤치마크에서 O4-Mini 및 Gemini 모델들의 상위권 성적 기록",
-    "GGUF 포맷 및 멀티모달 기능을 갖춘 오픈 모델들의 활발한 배포"
+    "Hugging Face에서 OCR 및 이미지-텍스트 변환 기능을 갖춘 경량 모델(Inkling-2-Mini 등)의 높은 관심도 확인",
+    "LiveCodeBench 벤치마크에서 Gemini 시리즈와 O4-Mini 모델이 상위권 성적 기록",
+    "GGUF 포맷 및 특정 태그(Uncensored, image-to-text)를 활용한 모델 배포 및 다운로드 증가"
   ],
   "daily_tags": [
-    "Multimodal",
+    "HuggingFace",
     "LiveCodeBench",
-    "HuggingFace_Trending"
+    "LLM_Trending"
   ],
-  "chat_message": "🧪 오늘의 Model & Eval Signals\n\n📌 오늘의 요약: Hugging Face에서는 멀티모달(Image-to-Text, Image-to-Video) 기능 중심의 신규 모델들이 주목받았으며, LiveCodeBench에서는 O4-Mini 및 Gemini 시리즈 모델들이 상위권 성적을 기록하며 코딩 성능 경쟁을 보여주었습니다.\n\n📍 1. AtomicChat/Inkling-2-Mini-Uncensored-GGUF\n🗂️ 소스: HF Model Trending | 유형: model_trending\n📝 요약: AtomicChat에서 공개한 Inkling-2-Mini-Uncensored-GGUF 모델이 높은 다운로드 수를 기록하며 주목받고 있습니다. 이 모델은 이미지와 텍스트를 동시에 처리하는 image-text-to-text 파이프라인을 지원합니다.\n🔗 링크: https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF\n\n📍 2. strata-engine/Inkling-2-Mini-Strata\n🗂️ 소스: HF Model Trending | 유형: model_trending\n📝 요약: strata-engine에서 공개한 Inkling-2-Mini-Strata 모델이 Hugging Face에서 주목받고 있습니다. 이 모델은 image-text-to-text 파이프라인을 지원하는 것이 특징입니다.\n🔗 링크: https://huggingface.co/strata-engine/Inkling-2-Mini-Strata\n\n📍 3. Lightricks/LTX-2.5\n🗂️ 소스: HF Model Trending | 유형: model_trending\n📝 요약: Lightricks에서 공개한 LTX-2.5 모델이 높은 다운로드 수를 기록하며 주목받고 있습니다. 이 모델은 image-to-video 파이프라인을 지원하는 것이 특징입니다.\n🔗 링크: https://huggingface.co/Lightricks/LTX-2.5\n\n📍 4. LiveCodeBench top model: O4-Mini (High)\n🗂️ 소스: LiveCodeBench | 유형: benchmark_snapshot\n📝 요약: LiveCodeBench 벤치마크에서 O4-Mini (High) 모델이 상위 성적을 기록했습니다. 해당 모델은 4개의 문제를 대상으로 테스트를 진행했습니다.\n🔗 링크: https://livecodebench.github.io/leaderboard.html\n\n📍 5. LiveCodeBench top model: Gemini-2.5-Pro-06-05\n🗂️ 소스: LiveCodeBench | 유형: benchmark_snapshot\n📝 요약: LiveCodeBench 벤치마크에서 Gemini-2.5-Pro-06-05 모델이 상위 성적을 기록했습니다. 해당 모델은 4개의 문제를 대상으로 테스트를 진행했습니다.\n🔗 링크: https://livecodebench.github.io/leaderboard.html\n\n출처: Model & Eval Signals\nHugging Face Trending, LiveCodeBench, SWE-bench, METR\n\n👉 전체 리포트\nhttps://github.com/osa-mayor/DailyUpdate/blob/main/ModelEvalSignals/model_eval_signals_2026-11-28.md",
+  "chat_message": "🧪 오늘의 Model & Eval Signals\n\n📌 오늘의 요약: Hugging Face에서는 경량화 및 특정 기능(OCR, Uncensored)에 특화된 모델들이 주목받았으며, LiveCodeBench에서는 Gemini 및 O4-Mini 모델들이 상위권 성적을 기록하며 코딩 성능 경쟁을 보여주었습니다.\n\n📍 1. llamaindex/OCRia-nano-1\n🗂️ 소스: HF Model Trending | 유형: model_trending\n📝 요약: llamaindex에서 공개한 OCRia-nano-1 모델이 Hugging Face에서 주목받고 있습니다. 이 모델은 image-to-text 파이프라인을 지원하는 경량 모델로 보입니다.\n🔗 링크: https://huggingface.co/llamaindex/OCRia-nano-1\n\n📍 2. AtomicChat/Inkling-2-Mini-Uncensored-GGUF\n🗂️ 소스: HF Model Trending | 유형: model_trending\n📝 요약: AtomicChat에서 공개한 Inkling-2-Mini-Uncensored-GGUF 모델이 높은 다운로드 수를 기록하며 주목받고 있습니다. 이 모델은 image-text-to-text 파이프라인을 지원하는 약 26B 파라미터 규모의 모델입니다.\n🔗 링크: https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF\n\n📍 3. ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF\n🗂️ 소스: HF Model Trending | 유형: model_trending\n📝 요약: ISTA-DASLab에서 공개한 Inkling-2-Mini-GSQ-RCO-GGUF 모델이 Hugging Face에서 주목받고 있습니다. 약 26B 파라미터를 가진 이 모델은 text-generation 태그로 분류되어 높은 다운로드 수를 기록 중입니다.\n🔗 링크: https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF\n\n📍 4. LiveCodeBench top model: O4-Mini (High)\n🗂️ 소스: LiveCodeBench | 유형: benchmark_snapshot\n📝 요약: LiveCodeBench 벤치마크에서 O4-Mini (High) 모델이 상위 성적을 기록했습니다. 해당 모델은 4개의 문제를 대상으로 테스트를 진행했습니다.\n🔗 링크: https://livecodebench.github.io/leaderboard.html\n\n📍 5. LiveCodeBench top model: Gemini-2.5-Pro-06-05\n🗂️ 소스: LiveCodeBench | 유형: benchmark_snapshot\n📝 요약: LiveCodeBench 벤치마크에서 Gemini-2.5-Pro-06-05 모델이 상위 성적을 기록했습니다. 해당 모델은 4개의 문제를 대상으로 테스트를 진행했습니다.\n🔗 링크: https://livecodebench.github.io/leaderboard.html\n\n출처: Model & Eval Signals\nHugging Face Trending, LiveCodeBench, SWE-bench, METR\n\n👉 전체 리포트\nhttps://github.com/osa-mayor/DailyUpdate/blob/main/ModelEvalSignals/model_eval_signals_2026-11-29.md",
   "items": [
+    {
+      "source_key": "hf_trending",
+      "source_name": "HF Model Trending",
+      "title": "llamaindex/OCRia-nano-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "category": "Model Trending",
+      "published_at_kst": "2026-11-28T05:22:11+09:00",
+      "published_date": "2026-11-28",
+      "original_description": "likes=402, downloads=9982, pipeline_tag=image-to-text",
+      "signal_type": "model_trending",
+      "metrics": {
+        "likes": 402,
+        "downloads": 9982,
+        "num_parameters": 0,
+        "pipeline_tag": "image-to-text"
+      },
+      "rank": 1,
+      "summary": "llamaindex에서 공개한 OCRia-nano-1 모델이 Hugging Face에서 주목받고 있습니다. 이 모델은 image-to-text 파이프라인을 지원하는 경량 모델로 보입니다.",
+      "key_points": [
+        "llamaindex/OCRia-nano-1 모델의 Hugging Face 트렌딩 기록",
+        "image-to-text 태그를 사용하는 OCR 관련 모델",
+        "약 9,982회의 다운로드와 402개의 likes를 기록 중"
+      ],
+      "tags": [
+        "llamaindex",
+        "OCRia-nano-1",
+        "image-to-text"
+      ]
+    },
     {
       "source_key": "hf_trending",
       "source_name": "HF Model Trending",
@@ -24,20 +53,20 @@
       "category": "Model Trending",
       "published_at_kst": "2026-11-28T03:44:10+09:00",
       "published_date": "2026-11-28",
-      "original_description": "likes=994, downloads=1059763, pipeline_tag=image-text-to-text",
+      "original_description": "likes=1091, downloads=1297386, pipeline_tag=image-text-to-text",
       "signal_type": "model_trending",
       "metrics": {
-        "likes": 994,
-        "downloads": 1059763,
+        "likes": 1091,
+        "downloads": 1297386,
         "num_parameters": 26070385152,
         "pipeline_tag": "image-text-to-text"
       },
-      "rank": 1,
-      "summary": "AtomicChat에서 공개한 Inkling-2-Mini-Uncensored-GGUF 모델이 높은 다운로드 수를 기록하며 주목받고 있습니다. 이 모델은 이미지와 텍스트를 동시에 처리하는 image-text-to-text 파이프라인을 지원합니다.",
+      "rank": 2,
+      "summary": "AtomicChat에서 공개한 Inkling-2-Mini-Uncensored-GGUF 모델이 높은 다운로드 수를 기록하며 주목받고 있습니다. 이 모델은 image-text-to-text 파이프라인을 지원하는 약 26B 파라미터 규모의 모델입니다.",
       "key_points": [
-        "Inkling-2-Mini-Uncensored-GGUF 모델의 다운로드 수가 1,000,000회를 돌파하며 높은 관심을 받고 있습니다.",
-        "해당 모델은 약 26B 파라미터를 가진 image-text-to-text 태그의 모델입니다.",
-        "GGUF 포맷으로 제공되어 다양한 환경에서의 활용 가능성을 보여줍니다."
+        "Inkling-2-Mini-Uncensored-GGUF 모델의 높은 사용자 유입(downloads 1,297,386회) 확인",
+        "약 26B(26,070,385,152) 파라미터 규모의 모델",
+        "image-text-to-text 파이프라인을 지원하는 멀티모달 성격의 모델"
       ],
       "tags": [
         "Inkling-2-Mini-Uncensored-GGUF",
@@ -48,59 +77,30 @@
     {
       "source_key": "hf_trending",
       "source_name": "HF Model Trending",
-      "title": "strata-engine/Inkling-2-Mini-Strata",
-      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "category": "Model Trending",
-      "published_at_kst": "2026-11-27T04:24:32+09:00",
+      "published_at_kst": "2026-11-27T06:53:17+09:00",
       "published_date": "2026-11-27",
-      "original_description": "likes=276, downloads=4532, pipeline_tag=image-text-to-text",
+      "original_description": "likes=354, downloads=97896, pipeline_tag=text-generation",
       "signal_type": "model_trending",
       "metrics": {
-        "likes": 276,
-        "downloads": 4532,
-        "num_parameters": 0,
-        "pipeline_tag": "image-text-to-text"
-      },
-      "rank": 2,
-      "summary": "strata-engine에서 공개한 Inkling-2-Mini-Strata 모델이 Hugging Face에서 주목받고 있습니다. 이 모델은 image-text-to-text 파이프라인을 지원하는 것이 특징입니다.",
-      "key_points": [
-        "Inkling-2-Mini-Strata 모델의 Hugging Face 배포",
-        "image-text-to-text 태그를 사용하는 멀티모달 모델",
-        "4,532회의 다운로드와 276개의 likes를 기록 중"
-      ],
-      "tags": [
-        "Inkling-2-Mini-Strata",
-        "image-text-to-text",
-        "Hugging Face"
-      ]
-    },
-    {
-      "source_key": "hf_trending",
-      "source_name": "HF Model Trending",
-      "title": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "category": "Model Trending",
-      "published_at_kst": "2026-11-26T19:57:37+09:00",
-      "published_date": "2026-11-26",
-      "original_description": "likes=13688, downloads=3080701, pipeline_tag=image-to-video",
-      "signal_type": "model_trending",
-      "metrics": {
-        "likes": 13688,
-        "downloads": 3080701,
-        "num_parameters": 0,
-        "pipeline_tag": "image-to-video"
+        "likes": 354,
+        "downloads": 97896,
+        "num_parameters": 26070385152,
+        "pipeline_tag": "text-generation"
       },
       "rank": 3,
-      "summary": "Lightricks에서 공개한 LTX-2.5 모델이 높은 다운로드 수를 기록하며 주목받고 있습니다. 이 모델은 image-to-video 파이프라인을 지원하는 것이 특징입니다.",
+      "summary": "ISTA-DASLab에서 공개한 Inkling-2-Mini-GSQ-RCO-GGUF 모델이 Hugging Face에서 주목받고 있습니다. 약 26B 파라미터를 가진 이 모델은 text-generation 태그로 분류되어 높은 다운로드 수를 기록 중입니다.",
       "key_points": [
-        "Lightricks에서 출시한 LTX-2.5 모델의 트렌드 상승",
-        "3,000,000회 이상의 높은 downloads 기록",
-        "image-to-video 기능을 제공하는 모델 파이프라인"
+        "ISTA-DASLab에서 배포한 Inkling-2-Mini-GSQ-RCO-GGUF 모델의 트렌딩 현황",
+        "약 26B(26,070,385,152) 파라미터 규모의 text-generation 모델",
+        "97,896회의 높은 다운로드 수를 기록하며 사용자 관심을 받고 있음"
       ],
       "tags": [
-        "Lightricks",
-        "LTX-2.5",
-        "image-to-video"
+        "Inkling-2-Mini-GSQ-RCO-GGUF",
+        "text-generation",
+        "Hugging Face"
       ]
     },
     {
